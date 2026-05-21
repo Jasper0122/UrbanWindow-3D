@@ -1,0 +1,72 @@
+{
+  "Building": {
+    "rgb": [
+      255,
+      255,
+      0
+    ],
+    "hex": "#ffff00",
+    "count": 1334953508,
+    "description": "黄色 (Yellow)"
+  },
+  "Sky": {
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "hex": "#0000ff",
+    "count": 181374322,
+    "description": "蓝色 (Blue)"
+  },
+  "Vegetation": {
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "hex": "#00ff00",
+    "count": 76642381,
+    "description": "浅绿色 (Light Green)"
+  },
+  "Road": {
+    "rgb": [
+      170,
+      170,
+      170
+    ],
+    "hex": "#aaaaaa",
+    "count": 64996195,
+    "description": "中灰色 (Medium Grey)"
+  },
+  "Waterbody": {
+    "rgb": [
+      96,
+      25,
+      134
+    ],
+    "hex": "#601986",
+    "count": 5117789,
+    "description": "深紫色 (Deep Purple)"
+  },
+  "Vehicle": {
+    "rgb": [
+      253,
+      167,
+      206
+    ],
+    "hex": "#fda7ce",
+    "count": 3549008,
+    "description": "浅粉色 (Light Pink)"
+  },
+  "Terrain": {
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "hex": "#ff0000",
+    "count": 1966797,
+    "description": "红色 (Red)"
+  }
+}
